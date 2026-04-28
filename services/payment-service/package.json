@@ -5,8 +5,8 @@
   "description": "Clean Stripe payment backend",
   "main": "service.js",
   "scripts": {
-    "start": "node service.js",
-    "dev": "nodemon service.js",
+    "start": "node init && node service.js",
+    "dev": "node init && nodemon service.js",
     "webhook:check": "node scripts/checkWebhookConfig.js"
   },
   "dependencies": {
